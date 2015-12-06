@@ -12,7 +12,7 @@
     - [Игровое состояние](ru_GameState)
     - [Сцена](ru_Scene)
     - [Слои](ru_Layers)
-    - [Виды](ru_Viewport)
+    - [Виды](ru_Viewports)
     - [Устройство ввода](ru_IOLegacy)
     - [Базовая нода](ru_BaseNode)
         - [Прямоугольник](ru_RectNode)
