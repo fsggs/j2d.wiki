@@ -3,6 +3,7 @@ jQuery.j2d is jquery adaptation of [j2ds](https://github.com/SkanerSoft/J2ds) gr
 
 ## Browser Support
 
+The browser has to support requestAnimationFrame and WebGL.
 Consequently, it supports the following natively:
 
 * Chrome 29+
