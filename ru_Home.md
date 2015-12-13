@@ -32,7 +32,3 @@ jQuery.j2d это jquery адаптация графической библио�
 * Chrome 29+
 * Firefox 30+
 
-## Лицензия
-
-BSD. © 2015 Dimitriy Kalugin, Zlib. © 2015 Нагель Петр
-
