@@ -1,43 +1,44 @@
 ## Текст
 
-Наследует: [BaseNode](#addBaseNode)
+Наследует: [Базовую ноду](ru_BaseNode)
 
 Если требуется вывести текст в вашей игре, вы можете создать соответствующий объект TextNode:
-
-    var pos = vec2df(50, 50), // Позиция
-        text = 'Привет Мир!\nЭто будет уже с новой строки\nИ это тоже.',
-        size = 15, // размер текста
-        color = 'red', // Цвет текста
-        family = 'sans-serif'; // Шрифт
-        lineWidth = 4, // Ширина обводки текста
-        lineColor = 'blue'; // Цвет обводки
-    var a = scene.addTextNode(pos, text, size, color, family, lineWidth, lineColor);
-
+```javascript
+var pos = vec2df(50, 50), // Позиция
+    text = 'Привет Мир!\nЭто будет уже с новой строки\nИ это тоже.',
+    size = 15, // размер текста
+    color = 'red', // Цвет текста
+    family = 'sans-serif', // Шрифт
+    lineWidth = 4, // Ширина обводки текста
+    lineColor = 'blue'; // Цвет обводки
+    
+var a = scene.addTextNode(pos, text, size, color, family, lineWidth, lineColor);
+```
 
 Если текст требуется изменить, есть команда:
-
-    a.setText('Новый текст');
-
+```javascript
+a.setText('Новый текст');
+```
 Для получения текста:
-
-    a.getText(); // 'Новый текст'
-
+```javascript
+a.getText(); // 'Новый текст'
+```
 Для задания нового размера текста:
-
-    a.setSize(18);
-
+```javascript
+a.setSize(18);
+```
 Чтобы узнать размер:
-
-    a.getSize(); // 18
-
+```javascript
+a.getSize(); // 18
+```
 Для вывода текста:
-
-    a.draw();
-
+```javascript
+a.draw();
+```
 Если вам требуется выводить динамический текст, который часто изменяется и его не требуется обрабатывать (не важен размер или контейнер):
-
-    a.drawSimpleText('Пример вывода простого текста\nНовая строка поддерживается.' [,vec2df(0, 0), colorText, lineColor]);
-
+```javascript
+a.drawSimpleText('Пример вывода простого текста\nНовая строка поддерживается.' [,vec2df(0, 0), colorText, lineColor]);
+```
 , где [,vec2df(0, 0), color, lineColor] - необязательные параметры для нового цвета и новой позиции. Если их не указать, текст
 будет выводиться в позиции самого объекта с его цветом и обводкой.
 

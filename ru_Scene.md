@@ -1,39 +1,43 @@
-## <a name="scene"></a> Сцена
+## Сцена
 
 Сцена - основная нода игрового менеджера.
-
-    // для облегчения доступа
-    var scene = j2ds.getScene();
-
+```javascript
+// для облегчения доступа
+var scene = j2d.getScene();
+```
 ### Инициализация
 Чтобы инициализировать сцену и привязать ее к canvas-элементу, используется команда:
-
-    var width = 640,  // ширина
-        height = 480; // высота
-    scene.init(width, height);
-
+```javascript
+var width = 640,  // ширина
+    height = 480; // высота
+scene.init(width, height);
+```
 ### Старт
-Чтобы начать игровой процесс, используется команда j2ds.scene.start():
-
-     scene.start(GameState, 25); // 25 fps
+Чтобы начать игровой процесс, используется команда j2d.scene.start():
+```javascript
+scene.start(GameState, 25); // 25 fps
+```
 
 ### Смена игрового состояния
 Для смены текущего игрового состояния на любое другое:
-
-    scene.setGameState(GameState2); // мгновенно переключится на GameState2
-
+```javascript
+scene.setGameState(GameState2); // мгновенно переключится на GameState2
+```
 > Примечание: GameState2 - это функция, описывающая игровое состояние.
 
 ### На весь экран
 Чтобы развернуть сцену на всю доступную область экрана:
 
-    // развернуть
-    scene.fullScreen(true);
-    // вернуть обратно
-    scene.fullScreen(false);
-
+```javascript
+// развернуть
+scene.resizeToFullPage(true);
+// вернуть обратно
+scene.resizeToFullPage(false);
+```
 ### Очистка сцены
 В игровом состоянии, если вы отрисовываете объекты, сцену нужно очищать перед
 отрисовкой, чтобы не возник эффект "рисования":
 
-    scene.clear();
+```javascript
+scene.clear();
+```

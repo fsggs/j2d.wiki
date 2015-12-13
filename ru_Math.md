@@ -4,11 +4,11 @@
 
 Для задания целочисленных координат можно использовать объект:
 ```javascript
-j2ds.vector.vec2di(0, 0)
+j2d.vector.vec2di(0, 0)
 ```
 Для задания вещественных координат:
 ```javascript
-j2ds.vector.vec2df(0.0, 0.0)
+j2d.vector.vec2df(0.0, 0.0)
 ```
 Для округления до целого числа можно использовать:
 ```javascript
@@ -16,7 +16,7 @@ parseInt(14.5)
 ```
 или:
 ```javascript
-j2ds.math.toInt(14.5)
+j2d.math.toInt(14.5)
 ```
 или:
 ```javascript
@@ -41,7 +41,7 @@ var min = 200, // минимальная граница
     max = 255, // максимальная граница
     alpha = 1; // прозрачность от 0 до 1
 
-var color = j2ds.math.rndColor(min, max, alpha);
+var color = j2d.math.randomColor(min, max, alpha);
 ```
 
 
@@ -53,8 +53,23 @@ var num= Rad(45); // 45'
 > Примечание: для быстрого доступа к этим функциям можно создать ссылки на них:
 >
 ```javascript
-var vec2df = j2ds.vector.vec2df;
-var Random = j2ds.math.random;
+var vec2df = j2d.vector.vec2df;
+var Random = j2d.math.random;
 /* и др. */
 ```
+
+---
+
+| Method J2D.vector  | Method J2Ds.vector | Описание                    |
+|------------------|------------------|-----------------------------|
+|vec2di (int: x, int: y)|vec2di|Задание целочисленных координат|
+|vec2df (float: x, float: y)|vec2df|Задание вещественных координат|
+
+
+| Method J2D.math  | Method J2Ds.math | Описание                    |
+|------------------|------------------|-----------------------------|
+|toInt (int: x)|toInt|Округление до целого числа|
+|randomColor (int: min, int: max, float: alpha)|rndColor|Получение рандомного цвета|
+|random (int: min, int: max: boolean: omitZero)|random|Рандомизации числа|
+|rad (int number)|rad|Перевод градусов в радианы|
     
