@@ -9,7 +9,3 @@ Consequently, it supports the following natively:
 * Chrome 29+
 * Firefox 30+
 
-## License
-
-BSD. © 2015 Dimitriy Kalugin, Zlib. © 2015 Нагель Петр
-
